@@ -50,4 +50,4 @@
 
 P.s. Создано с помощью разных топовых LLM, но основной вклад сделал Claude Opus 5.5
 
-<iframe src="https://youtu.be/MBV80-uQu_U"></iframe>
+[![Смотреть демонстрацию игры Arkanoid](https://youtu.be/MBV80-uQu_U)
