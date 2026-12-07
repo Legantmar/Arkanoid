@@ -1,5 +1,5 @@
-![Uploading screen_arkanoid_1.png…]()
 
+![Скриншот проекта](https://raw.githubusercontent.com/Legantmar/Arkanoid/refs/heads/main/screen_arkanoid_1.png)
 # Arkanoid — классика, которая стала лучше
 
 ### 🎮 Контента — вдвое больше, чем в классике
